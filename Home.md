@@ -15,6 +15,6 @@ Today I also did a code review. I already knew my code was horrible, because I o
 Presented the alpha version during class. Still encountered a few bugs. Mainly with reloading the data. Some data was still saved in the app that was changed in the database. Couldn't do any work today.
 
 #### Monday June 15
-Fixed the bugs. Also moved the code that handled the data processing from the view controller to the Rooster class. I also finished implementing the action sheet properly. Up until today all options were visible for all shifts, which made it possible to perform an action that is not relevant for a shift's status. Last but not least the user is now able to log-out.
+Fixed the bugs. Also moved the code that handled the data processing from the view controller to the Rooster class. I thought I would be using an event emitter to signal to the view controller that the data was retrieved, but I ended up just giving a callback function as argument to the function retrieving the data. I also finished implementing the action sheet properly. Up until today all options were visible for all shifts, which made it possible to perform an action that is not relevant for a shift's status. Last but not least the user is now able to log-out.
 
 
