@@ -10,3 +10,11 @@ Couldn't get the action buttons in the popover menu to work correctly (they had 
 #### Thursday June 11
 Worked on loading the data from the database into the Table View in a smooth manner. Solution was to retrieve the data and reload the table view in every viewWillAppear(). This seems highly inefficient. I will look into using and EventEmitter that has ViewControllers listen to events in the datamodel. Also, I went back to the actionSheet for options instead of swiping. This is because in the final product, there need to be multiple actions per cell. This is not supported in my implementation of the swipe options.
 Today I also did a code review. I already knew my code was horrible, because I only paid attention to functionality. But having fresh eyes look at it reminded me I have to do a bit more clean-up before I continue.
+
+#### Friday June 12
+Presented the alpha version during class. Still encountered a few bugs. Mainly with reloading the data. Some data was still saved in the app that was changed in the database. Couldn't do any work today.
+
+#### Monday June 15
+Fixed the bugs. Also moved the code that handled the data processing from the view controller to the Rooster class. I also finished implementing the action sheet properly. Up until today all options were visible for all shifts, which made it possible to perform an action that is not relevant for a shift's status. Last but not least the user is now able to log-out.
+
+
