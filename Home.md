@@ -17,4 +17,12 @@ Presented the alpha version during class. Still encountered a few bugs. Mainly w
 #### Monday June 15
 Fixed the bugs. Also moved the code that handled the data processing from the view controller to the Rooster class. I thought I would be using an event emitter to signal to the view controller that the data was retrieved, but I ended up just giving a callback function as argument to the function retrieving the data. I also finished implementing the action sheet properly. Up until today all options were visible for all shifts, which made it possible to perform an action that is not relevant for a shift's status. Last but not least the user is now able to log-out.
 
+#### Tueseday June 16
+In addition tho the conditional actions in the action sheet, there is now the option the revoke a supplied shift. I've rewritten some function to be more general. But there is a long way to go. I added a Request class that is different from a Shift but they need to go the same operations to prepare the array containing them for the tableView. Will look into enums, but won't spend too much time on this in this week. Next week is refactoring.
+The Request class was needed to save request made in the SelectRequestsViewController to the database. In this view the user can select multiple dates from a table on which he/she wants to work an extra shift. These requests get loaded by the GezochtViewController. Eventually users will be able to reply tho requests with suggestions (a shift they own on that particular date).
+
+#### Wednesday June 17
+The code review was today, so I made an attempt to clean up a bit. Moved all code to do with the actions sheets to a seperate file. There was a hurdle where the actions associated with the sheet needed to manipulate/reload data that belonged to the view in which they are presented. Fixed this by setting the delegate of the action sheet to the viewcontroller that calls it. Also added comments to most of the code, but not yet all.
+Lastly I started implementing the SuggestionViewController in which a user can select one or more shifts to propose in a trade or suggest as a reply to a request.
+
 
