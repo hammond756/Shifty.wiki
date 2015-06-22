@@ -25,4 +25,9 @@ The Request class was needed to save request made in the SelectRequestsViewContr
 The code review was today, so I made an attempt to clean up a bit. Moved all code to do with the actions sheets to a seperate file. There was a hurdle where the actions associated with the sheet needed to manipulate/reload data that belonged to the view in which they are presented. Fixed this by setting the delegate of the action sheet to the viewcontroller that calls it. Also added comments to most of the code, but not yet all.
 Lastly I started implementing the SuggestionViewController in which a user can select one or more shifts to propose in a trade or suggest as a reply to a request.
 
+#### Thursday June 18
+Finished implementing the SuggestionViewController. The current user's shifts are diplayed and he/she can select multiple shifts to propose. However, this behaviour is too general for replying to requests. Requests are made per day, so the only shifts that are relevant, are shifts on that day. Added this constraint to my to-do list. Also, the data doesn't refresh properly inside the app after accepting a suggestion. Besides that, all the functions associated with sending and accepting suggestions are done. 
+Furthermore I cleaned up the code significantly by re-writing some functions that performed the same operations on different data types to one function that accepts a generic type (conforming to a certain protocol) as a parameter. Also started to make a family tree for the viewcontrollers, because they share a lot of behaviour. Will continue this next week.
 
+#### Friday June 19
+Today was the deadline for the Beta-version. During the presentation there were still some bugs that came to light. Didn't do much for functionality today. Moved some code to a helper class.
