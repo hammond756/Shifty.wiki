@@ -31,3 +31,16 @@ Furthermore I cleaned up the code significantly by re-writing some functions tha
 
 #### Friday June 19
 Today was the deadline for the Beta-version. During the presentation there were still some bugs that came to light. Didn't do much for functionality today. Moved some code to a helper class.
+
+#### Monday June 22
+Started making steps towards making the app more user friendly. Empty table views now hide to show a label with a relevant message (and possibly a button to perform an action) and there is an activity indicator that shows when a view is loading data. Jaap did a stress test and found many corner cases that I'll have to catch.
+
+#### Tuesday June 23
+Caught corner cases. Fixed most of them (mostly to do with accepting/approving suggestions), showing appropriate message on an illegal action (UIAlertView). Also added a delete option for fixed shifts. Earlier mentioned issue of keeping the shifts up to date resolved. On loading the personal schedule, a function checks wether the last shift is a fixed number of weeks from now. If not, an extra shift gets generated.
+Started a little experiment with delegating tasks from the Rooster class to a viewcontroller. Will see how this works out.
+
+#### Wednesday June 24
+Fixed SelectRequestView to show only relevant dates (dates that are not yet requested by the user and are not owned by user). The RoosterDelegate experiment was a flop. But I'll keep it in mind for the future, because the class is now an intricate web of callback functions. Also made steps towards cleaning the code. Unified formatting of similar code blocks. Rewrote the refresh process.
+
+#### Thursday June 25
+No big changes. Major clean up: decided to define all the string constants used in the code in structs (eg. ParseClass, Weekday, Action) and added comments. Also improved the interaction of selecting a cell. Will start with REPORT.md tonight.
